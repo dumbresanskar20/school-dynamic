@@ -1,0 +1,4 @@
+# Preserve existing public media and send new local uploads to the school API.
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^uploads/(.+)$ api/uploads/$1 [END]

@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History of the School | Your School Name</title>
+    <meta name="description" content="History of the School at the fictional Your School Name demonstration campus.">
+    <link rel="icon" type="image/png" href="assets/demo-logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .history-intro-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: var(--space-xl, 2.5rem);
+            align-items: center;
+            margin-bottom: var(--space-2xl, 3.5rem);
+        }
+        @media (max-width: 900px) {
+            .history-intro-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .history-img-frame {
+            border-radius: var(--radius-lg, 16px);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            border: 4px solid var(--white);
+            position: relative;
+        }
+        .history-img-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+        .history-img-frame:hover img {
+            transform: scale(1.03);
+        }
+        .milestone-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #fef08a;
+            color: #854d0e;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        .photo-gallery-strip {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: var(--space-xl, 2.5rem);
+        }
+        @media (max-width: 768px) {
+            .photo-gallery-strip {
+                grid-template-columns: 1fr;
+            }
+        }
+        .gallery-card {
+            border-radius: var(--radius-md, 12px);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            background: var(--white);
+            border: 1px solid #e2e8f0;
+        }
+        .gallery-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+        .gallery-card-caption {
+            padding: 1rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--dark);
+            text-align: center;
+        }
+    </style>
+<link rel="stylesheet" href="css/mobile.css"></head>
+<body>
+    <!-- Top Contact Bar -->
+    <div class="top-contact-bar">
+        <div class="container top-contact-container">
+            <div class="top-contact-left">
+                <a href="tel:+919096622683" class="top-contact-item"><i class="fa-solid fa-phone"></i> 90966 22683</a>
+                <a href="mailto:dypcoei_incubation@dypatilef.com" class="top-contact-item"><i class="fa-solid fa-envelope"></i> dypcoei_incubation@dypatilef.com</a>
+            </div>
+            <div class="top-contact-right">
+                <div class="top-social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+                <a href="admin.html" class="admin-login-btn"><i class="fa-solid fa-user-lock"></i> Admin Login</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header" id="mainHeader">
+        <div class="container header-container">
+            <a href="index.html" class="school-logo" id="schoolLogo">
+                <img src="assets/demo-logo.png" alt="Demo logo illustration" class="logo-img">
+                <div class="logo-text">
+                    <span class="school-name">Your School Name</span>
+                    <span class="school-motto">Dr. D. Y. Patil College of Engineering and Innovation</span>
+                </div>
+            </a>
+            <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
+                <div class="nav-item nav-item-dropdown">
+                    <a href="about.html" class="nav-link">About Us <i class="fa fa-chevron-down" style="font-size:0.7rem;"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="history.html" class="dropdown-link"><i class="fa-solid fa-landmark"></i> History of the School</a>
+                        <a href="vision-mission.html" class="dropdown-link"><i class="fa-solid fa-compass"></i> Vision &amp; Mission</a>
+                        <a href="principal-message.html" class="dropdown-link"><i class="fa-solid fa-user-tie"></i> Principal's Message</a>
+                        <a href="management.html" class="dropdown-link"><i class="fa-solid fa-hands-holding-child"></i> Management &amp; Philosophy</a>
+                    </div>
+                </div>
+                <div class="nav-item nav-item-dropdown">
+                    <a href="academics.html" class="nav-link">Academics <i class="fa fa-chevron-down" style="font-size:0.7rem;"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="pre-primary-activities.html" class="dropdown-link"><i class="fa-solid fa-shapes"></i> Pre-Primary</a>
+                        <a href="primary-school.html" class="dropdown-link"><i class="fa-solid fa-book-open-reader"></i> Primary (Grades 1–4)</a>
+                        <a href="secondary-school.html" class="dropdown-link"><i class="fa-solid fa-school"></i> Secondary (SSC)</a>
+                        <a href="syllabus.html" class="dropdown-link"><i class="fa-solid fa-file-pdf"></i> Syllabus &amp; Curriculum</a>
+                        <a href="academic-calendar.html" class="dropdown-link"><i class="fa-solid fa-calendar-days"></i> Calendar &amp; Exams</a>
+                        <a href="timetable.html" class="dropdown-link"><i class="fa-solid fa-table"></i> Timetable</a>
+                        <a href="faculty.html" class="dropdown-link"><i class="fa-solid fa-chalkboard-user"></i> Faculty &amp; Staff</a>
+                    </div>
+                </div>
+                <div class="nav-item nav-item-dropdown">
+                    <a href="admission.html" class="nav-link">Admissions <i class="fa fa-chevron-down" style="font-size:0.7rem;"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="admission.html#admissionProcess" class="dropdown-link"><i class="fa-solid fa-clipboard-list"></i> Admission Process</a>
+                        <a href="admission.html#eligibility" class="dropdown-link"><i class="fa-solid fa-file-lines"></i> Eligibility &amp; Documents</a>
+                        <a href="admission-enquiry.html" class="dropdown-link"><i class="fa-solid fa-paper-plane"></i> Online Enquiry Form</a>
+                    </div>
+                </div>
+                <div class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></div>
+                <div class="nav-item nav-item-dropdown">
+                    <a href="student-life.html" class="nav-link">Student Life <i class="fa fa-chevron-down" style="font-size:0.7rem;"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="sports.html" class="dropdown-link"><i class="fa-solid fa-medal"></i> Sports &amp; Athletics</a>
+                        <a href="cultural-activities.html" class="dropdown-link"><i class="fa-solid fa-masks-theater"></i> Cultural Activities</a>
+                        <a href="pre-primary-activities.html" class="dropdown-link"><i class="fa-solid fa-shapes"></i> Pre-Primary Activities</a>
+                        <a href="educational-trips.html" class="dropdown-link"><i class="fa-solid fa-bus"></i> Educational Trips</a>
+                    </div>
+                </div>
+                <div class="nav-item nav-item-dropdown">
+                    <a href="achievements.html" class="nav-link">Achievements <i class="fa fa-chevron-down" style="font-size:0.7rem;"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="achievements.html" class="dropdown-link"><i class="fa-solid fa-award"></i> Student Achievements</a>
+                        <a href="ssc-toppers.html" class="dropdown-link"><i class="fa-solid fa-trophy"></i> SSC Toppers</a>
+                    </div>
+                </div>
+                <div class="nav-item nav-item-dropdown">
+                    <a href="#" class="nav-link">More <i class="fa fa-chevron-down" style="font-size:0.7rem;"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                        <a href="facilities.html" class="dropdown-link"><i class="fa-solid fa-building"></i> Facilities</a>
+                        <a href="news.html" class="dropdown-link"><i class="fa-solid fa-bullhorn"></i> News &amp; Notices</a>
+                        <a href="parents.html" class="dropdown-link"><i class="fa-solid fa-users"></i> Parents Corner</a>
+                        <a href="alumni.html" class="dropdown-link"><i class="fa-solid fa-user-graduate"></i> Alumni</a>
+                    </div>
+                </div>
+                <div class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="background-image: url('assets/demo-campus.png');">
+        <div class="container">
+            <h1>History of the School</h1>
+            <div class="breadcrumbs"><a href="index.html" style="color: var(--secondary-light);">Home</a> <span>/</span> <a href="about.html" style="color: var(--secondary-light);">About Us</a> <span>/</span> History</div>
+        </div>
+    </section>
+
+    <!-- History Overview Section -->
+    <section class="content-section">
+        <div class="container">
+
+            <!-- How the Demo Campus Began -->
+            <div class="history-intro-grid">
+                <div>
+                    <span class="milestone-badge"><i class="fa-solid fa-landmark"></i> Founded in 2016</span>
+                    <h2 style="font-size: 2.2rem; color: var(--dark); margin-bottom: 1.25rem;">How the Demo Campus Began</h2>
+                    <p style="font-size: 1.05rem; line-height: 1.8; color: var(--dark-muted); margin-bottom: 1rem;">The fictional campus began with a neighbourhood reading room.</p>
+                    <p style="font-size: 1.05rem; line-height: 1.8; color: var(--dark-muted); margin-bottom: 1rem;">Families shared books and art supplies for the first reading afternoon.</p>
+                    <p style="font-size: 1.05rem; line-height: 1.8; color: var(--dark-muted); margin-bottom: 1rem;">
+                        Our founder, <strong>Anika Varma</strong>, started a reading club where children could borrow books and share stories. The club grew into a school with a library at its heart.
+                    </p>
+                    <p style="font-size: 1.05rem; line-height: 1.8; color: var(--dark-muted);">
+                        Founded in 2016, Your School Name began as a community school. Guided by the enduring principles of faith, integrity, compassion and perseverance, the school began its journey with humble beginnings and a steadfast commitment to meaningful education.
+                    </p>
+                </div>
+                <div>
+                    <div class="history-img-frame" style="height: 380px;">
+                        <img src="assets/demo-campus.png" alt="Demo campus illustration" onerror="this.src='assets/demo-campus.png'">
+                    </div>
+                    <p style="text-align: center; font-size: 0.85rem; color: #64748b; margin-top: 8px;">
+                        <i class="fa-solid fa-camera"></i> Your School Name Main Campus, Willowbrook
+                    </p>
+                </div>
+            </div>
+
+            <!-- A President Who Listens -->
+            <div class="info-card" style="border-left: 5px solid var(--primary); text-align: left; margin-bottom: var(--space-2xl, 3.5rem); background: var(--light, #f8fafc);">
+                <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                    <div style="font-size: 2rem; color: var(--primary); flex-shrink: 0;"><i class="fa-solid fa-cross"></i></div>
+                    <div>
+                        <h3 style="font-size: 1.3rem; margin: 0 0 8px; color: var(--dark);">A President Who Listens</h3>
+                        <p style="font-size: 0.95rem; line-height: 1.7; color: var(--dark-muted); margin: 0 0 0.75rem;">
+                            <strong>Rohan Mehta</strong>, the school president, meets with teachers and families each term to plan improvements to school life.
+                        </p>
+                        <p style="font-size: 0.95rem; line-height: 1.7; color: var(--dark-muted); margin: 0;">
+                            One recent project turned a corner of the playground into an outdoor reading space.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- A Vision Strengthened by Dedicated Leadership -->
+            <div class="info-card" style="border-left: 5px solid var(--secondary); text-align: left; margin-bottom: var(--space-2xl, 3.5rem); background: var(--light, #f8fafc);">
+                <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                    <div style="font-size: 2rem; color: var(--secondary); flex-shrink: 0;"><i class="fa-solid fa-building-columns"></i></div>
+                    <div>
+                        <h3 style="font-size: 1.3rem; margin: 0 0 8px; color: var(--dark);">A Vision Strengthened by Dedicated Leadership</h3>
+                        <p style="font-size: 0.95rem; line-height: 1.7; color: var(--dark-muted); margin: 0 0 0.75rem;">
+                            <strong>Leena Saran</strong>, the school director, helps teachers try new approaches in the classroom.
+                        </p>
+                        <p style="font-size: 0.95rem; line-height: 1.7; color: var(--dark-muted); margin: 0 0 0.75rem;">
+                            She started an afternoon workshop where students build science models from everyday materials.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- A Legacy That Inspires the Future -->
+            <div class="section-header">
+                <h2>A Legacy That Inspires the Future</h2>
+            </div>
+            <div style="margin-bottom: var(--space-2xl, 3.5rem);">
+                <p style="font-size: 1.05rem; line-height: 1.8; color: var(--dark-muted); margin-bottom: 1rem;">The demo curriculum includes reading, mathematics, art and collaborative projects.</p>
+                <p style="font-size: 1.05rem; line-height: 1.8; color: var(--dark-muted); margin-bottom: 1rem;">
+                    The reading club and science workshop still bring students of different ages together to learn from one another.
+                </p>
+                <p style="font-size: 1.05rem; line-height: 1.8; color: var(--dark-muted); margin-bottom: 1rem;">
+                    Today, Your School Name carries this distinguished legacy forward with pride and purpose — empowering young minds with knowledge, grounding them in enduring values and inspiring them to become responsible citizens and leaders of tomorrow.
+                </p>
+                <p style="font-size: 1.1rem; line-height: 1.8; color: var(--primary); font-weight: 600; font-style: italic; text-align: center; margin-top: 2rem;">
+                    “Our legacy is measured not merely by the years behind us, but by the lives we shape, the dreams we nurture and the brighter future we strive to create.”
+                </p>
+            </div>
+
+            <!-- Campus Image Strip -->
+            <div class="section-header" style="margin-top: var(--space-xl);">
+                <h2>Campus &amp; Heritage Glimpses</h2>
+                <p>Spaces where generations of students have learned, played, and achieved greatness.</p>
+            </div>
+            <div class="photo-gallery-strip">
+                <div class="gallery-card">
+                    <img src="assets/demo-campus.png" alt="Demo campus illustration" onerror="this.src='assets/demo-campus.png'">
+                    <div class="gallery-card-caption"><i class="fa-solid fa-door-open"></i> Main Campus Entrance Gate</div>
+                </div>
+                <div class="gallery-card">
+                    <img src="assets/demo-books.png" alt="Demo books illustration" onerror="this.src='assets/demo-campus.png'">
+                    <div class="gallery-card-caption"><i class="fa-solid fa-chalkboard"></i> Interactive Learning Classrooms</div>
+                </div>
+                <div class="gallery-card">
+                    <img src="assets/demo-books.png" alt="Demo books illustration" onerror="this.src='assets/demo-field.png'">
+                    <div class="gallery-card-caption"><i class="fa-solid fa-flask"></i> Annual Science &amp; Art Exhibition</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <div class="footer-brand">Your School Name</div>
+                    <p>Fictional demonstration campus. Profiles, events and results are sample data.</p>
+                    <p style="color:var(--secondary);font-weight:600;font-size:0.9rem;">"Curiosity grows through practice"</p>
+                    <div class="footer-map">
+                        <iframe class="campus-map" title="Location of Dr. D. Y. Patil College of Engineering and Innovation" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d249.35486787886788!2d73.68809011194539!3d18.747223275239428!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9cb1ccba37b%3A0x3f85c90cf9e5ab90!2sD%20Y%20Patil%20College%20Of%20Engineering.!5e1!3m2!1sen!2sin!4v1797091563395!5m2!1sen!2sin" width="600" height="450" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About School</a></li>
+                        <li><a href="history.html">School History</a></li>
+                        <li><a href="vision-mission.html">Vision &amp; Mission</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="admission.html">Admissions</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Get in Touch</h3>
+                    <ul class="footer-contact-info">
+                        <li><i class="fa fa-map-marker-alt"></i><span>Dr. D. Y. Patil College of Engineering and Innovation</span></li>
+                        <li><i class="fa fa-phone"></i><a href="tel:+919096622683">90966 22683</a></li>
+                        <li><i class="fa fa-envelope"></i><a href="mailto:dypcoei_incubation@dypatilef.com">dypcoei_incubation@dypatilef.com</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Office Hours</h3>
+                    <p>For admissions, fee queries, and school visits:</p>
+                    <ul class="footer-contact-info">
+                        <li><i class="fa fa-clock" style="color:var(--secondary);"></i><span>Monday to Saturday:<br>9:15 AM to 4:30 PM</span></li>
+                    </ul>
+                    <div class="footer-social" style="margin-top:var(--space-md);">
+                        <a href="https://www.facebook.com/people/Dypcoei-IC/61572056130494/"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/dypcoei_incubation_centre/"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://x.com/dypcoei_ic" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-inner">
+                    <p>© 2026 Your School Name. All rights reserved.</p>
+                    <p>Managed by <a href="https://dypcoeiincubationcentre.com/">DYPCOEI Incubation Centre</a> and <a href="http://elitesoftwares.co.in/">Elite Softwares</a>.</p>
+                    
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919096622683" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-chevron-up fa-solid"></i></button>
+
+    <script src="js/api.js"></script>
+    <script src="js/admin-auth.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
